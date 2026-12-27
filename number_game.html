@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ghoul</title>
+</head>
+<body>
+<h1 id="head">Guess The Number</h1>
+<p id="end_top">
+    Aw, man...
+</p>
+<p id="end_text">
+    You lost! <br>
+    The number was []
+</p>
+<div id="again_contain">
+    <button id="again">Play Again</button>
+</div>
+<p id="intro">A number will be picked based on the level of difficulty you select. You will make a guess on what that number is,
+    and if it's wrong, the game will tell you whether the number is higher or lower than your guess. Try your best to
+    guess the number in as few tries as possible. If you run out of tries, you lose.</p>
+<p id="select diff">Select a difficulty</p>
+<p id="pick_a_num">Pick a number between ()</p>
+<div id="buttons">
+    <button id="easy">
+        Easy <br>
+        1 to 10
+    </button>
+    <button id="medium">
+        Medium <br>
+        1 to 100
+    </button>
+    <button id="hard">
+        Hard <br>
+        -500 to 500
+    </button>
+</div>
+<div id="start_contain">
+    <button id="start">Start</button>
+</div>
+<div id="tries_contain">
+    <span id="tries"></span>
+</div>
+&nbsp;
+<div id="hint_contain">
+    <span id="hint"></span>
+</div>
+<div id="senku_contain">
+    <img src="https://lh3.googleusercontent.com/pw/AP1GczPOtold2xMqTuTb-Dfq7M96ov6vk98AVuyP7JtjRjlFg7tHDtN8ScW1-y5XHAV1Khd92pyQ5cZNsEUy4a49LGJ8E1EvdghGXKk08UWQCrBPmIhRchU=w2400" alt="senku" id="senku">
+</div>
+<form id="form">
+    <label for="textbox"></label>
+    <input type="text" id="textbox" autocomplete="off">
+</form>
+<div id="enter_contain">
+    <input type="button" value="Enter" id="enter">
+</div>
+<script src="/number_game.js"></script>
+<link rel="stylesheet" href="./another.css">
+</body>
+</html>
